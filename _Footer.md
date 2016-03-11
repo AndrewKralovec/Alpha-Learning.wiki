@@ -5,6 +5,7 @@
 **Role**            **Stories**  
 
 **Student**        
+               
                 1. Post Content   
 
                 2. Create Study Material 
@@ -14,6 +15,7 @@
                 4. Uploading  
 
 **Admin/Teacher**   
+               
                 1. Create Classes/Remove Classes 
 
                 2. Accept people Into Classes  
