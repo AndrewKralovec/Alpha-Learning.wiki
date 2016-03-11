@@ -2,7 +2,7 @@
 
 ## Sprint Plan 2 
 
-**Role**            **Stories**  
+**Role**     /       **Stories**  
 
 **Student**        
                
